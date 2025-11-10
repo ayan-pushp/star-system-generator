@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Star System Generator</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="topbar">
+      <h1>Star System Generator</h1>
+      <div id="controls-summary">Mode: <span id="mode">Top View</span></div>
+    </div>
+    <div id="help">
+      <h3>Keys</h3>
+      <ul>
+        <li><b>M</b>: Toggle view (Top / 3D)</li>
+        <li><b>Space</b>: Toggle planet motion (start/stop selected)</li>
+        <li><b>Arrow Up / Down</b>: Increase / decrease speed of selected planet</li>
+        <li><b>Arrow Left / Right</b>: Scale down / scale up (only when stationary)</li>
+        <li><b>X / x, Y / y, Z / z</b>: Rotate selected planet + / - around axis (when stationary)</li>
+        <li><b>A</b>: Add a planet</li>
+        <li><b>Delete</b>: Delete selected planet (min 3 preserved)</li>
+        <li>Click (in Top View): pick/select planet</li>
+        <li>Mouse drag (in 3D View): rotate camera</li>
+      </ul>
+    </div>
+  </div>
+  <div id="canvas-container"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

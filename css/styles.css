@@ -1,0 +1,7 @@
+html,body{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif}
+#canvas-container{position:absolute;top:0;left:0;right:0;bottom:0}
+#ui{position:fixed;left:8px;top:8px;z-index:10;color:#fff}
+#topbar{background:rgba(0,0,0,0.5);padding:8px;border-radius:6px}
+#help{background:rgba(0,0,0,0.35);padding:8px;border-radius:6px;margin-top:8px;max-width:320px}
+#help ul{margin:0 0 0 16px;padding:0}
+#controls-summary{margin-top:6px;font-size:14px}
